@@ -5,4 +5,4 @@
 
 Finalizar con `npm install`
 
-Volver a la home [Home](Home)
+Volver a la [Home](Home)
